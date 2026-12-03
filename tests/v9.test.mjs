@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {monthlySeries,draftKey,draftBody,reorder} from '../lib/pro.mjs';
+test('monthly totals use transaction date',()=>assert.deepEqual(monthlySeries([{module:'wallet',created:'2025-01-01',data:{date:'2025-02-01',amount:20,kind:'income'}},{module:'wallet',data:{date:'2025-02-02',amount:5,kind:'expense'}}]),[{month:'2025-02',income:20,expense:5}]));
+test('draft validation',()=>{assert.equal(draftKey('docs','new'),'docs:new');assert.throws(()=>draftKey('wallet','new'));assert.throws(()=>draftBody('x'.repeat(50001)));assert.equal(draftBody(''),'')});
+test('workflow order immutable',()=>{const a=['tasks','mail'];assert.deepEqual(reorder(a,0,1),['mail','tasks']);assert.deepEqual(a,['tasks','mail']);assert.equal(reorder(a,-1,1),a)});

@@ -1,0 +1,3 @@
+# V43 release candidate (partial)
+Back up project and PostgreSQL; sync pending changes before upgrading. Merge patch over V40, preserve .env.local, run npm install, npm test, npm run build, npm run dev and worker separately. No SQL migration added. Rollback by restoring V40 source; encrypted queue remains compatible with V40.
+Manual merge uses JSON editing for PUT conflicts only. Legacy plaintext queue items are encrypted when read for the active account, not immediately at startup. Existing tests pass; new browser behavior unverified. WebSocket, full RBAC, admin and individual app redesign remain unfinished. Build blocked by missing Next dependency.

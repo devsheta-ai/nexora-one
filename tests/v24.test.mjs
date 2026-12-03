@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {groupStream} from '../lib/stream24.mjs';
+test('stream sends snapshot and no-store headers',async()=>{const a=new AbortController();const r=groupStream(a.signal,async()=>({messages:[],typing:[]}));assert.match(r.headers.get('content-type'),/event-stream/);assert.match(r.headers.get('cache-control'),/no-store/);const reader=r.body.getReader();assert.equal(new TextDecoder().decode((await reader.read()).value),'data: {"messages":[],"typing":[]}\n\n');a.abort();assert.equal((await reader.read()).done,true)});
+test('revoked membership closes stream',async()=>{const r=groupStream(new AbortController().signal,async()=>null);assert.equal((await r.body.getReader().read()).done,true)});
+test('stream failure closes safely',async()=>{const r=groupStream(new AbortController().signal,async()=>{throw Error('db')});assert.equal((await r.body.getReader().read()).done,true)});

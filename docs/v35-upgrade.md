@@ -1,0 +1,2 @@
+# Spatial 35 upgrade
+Back up project and PostgreSQL. Merge patch into V34, retain .env.local. Run npm install, npm test, npm run build, npm run dev. Worker unchanged. Control > Window animation selects five effects. Auto-fit also enables edge snapping; manual drag and resize remain. Shared visual styling covers all apps, not individual business logic rewrites. No migration or new dependencies. Browser and database not tested; build blocked by missing Next.js. Roll back by restoring V34 project backup. Existing pending backend features unchanged.

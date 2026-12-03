@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {presenceAllowed,presenceLabel,validCursor} from '../lib/workspace28.mjs';
+test('presence restricted to contacts in policy helper',()=>{assert.equal(presenceAllowed('a','b',['b']),true);assert.equal(presenceAllowed('a','c',['b']),false);assert.equal(presenceAllowed('a','a',['a']),false)});
+test('presence expiry and invalid dates',()=>{const now=Date.parse('2026-01-01T00:02:00Z');assert.equal(presenceLabel('2026-01-01T00:01:00Z',now),'Online recently');assert.equal(presenceLabel('2026-01-01T00:00:00Z',now),'Offline');assert.equal(presenceLabel(null,now),'Offline')});
+test('history cursor validates UUID',()=>{assert.equal(validCursor('12345678-1234-1234-1234-123456789abc'),true);assert.equal(validCursor('bad'),false)});

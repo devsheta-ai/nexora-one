@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {changeBranch,previewFlow} from '../lib/flow30.mjs';
+test('branch actions reorder without mutating source',()=>{const a=['tasks','mail'];assert.deepEqual(changeBranch(a,'down',0),['mail','tasks']);assert.deepEqual(a,['tasks','mail']);});
+test('branch action limit and validation',()=>{const a=Array(5).fill('mail');assert.deepEqual(changeBranch(a,'add',0,'tasks'),a);assert.deepEqual(changeBranch([],'add',0,'invalid'),[]);});
+test('preview uses runtime branch conditions',()=>{const r={condition:'expense',targets:['tasks'],elseTargets:['mail','calendar']};assert.deepEqual(previewFlow(r,{kind:'income'}),{branch:'False',actions:['mail','calendar']});assert.deepEqual(previewFlow(r,{kind:'expense'}),{branch:'True',actions:['tasks']});assert.deepEqual(previewFlow({...r,enabled:false},{}),{branch:'Disabled',actions:[]});});

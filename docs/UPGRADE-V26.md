@@ -1,0 +1,2 @@
+# V26 upgrade
+Back up project and PostgreSQL. Merge patch into V25. Keep .env.local and uploaded files. Run npm install, npm test, npm run build, npm run dev. No migration. Roll back by restoring changed files from V25 backup. Message deletion is permanent for both participants; only sender may edit/delete. Search covers loaded latest 100 messages only. SSE remains, not WebSocket. Live database, JSX/browser and production build unverified. Other major pending features remain pending.

@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {walletTrend} from '../lib/integration17.mjs';import {messageInput} from '../lib/mega19.mjs';
+test('wallet chart includes opening balance before last 30 transactions',()=>{const rows=Array.from({length:40},(_,i)=>({module:'wallet',data:{date:new Date(Date.UTC(2025,0,i+1)).toISOString().slice(0,10),amount:10,kind:'income'}}));const trend=walletTrend(rows);assert.equal(trend.length,30);assert.equal(trend[0].balance,110);assert.equal(trend.at(-1).balance,400)});
+test('group messages reject non-string payloads',()=>{for(const value of [1,{},[],true,null])assert.throws(()=>messageInput(value));assert.equal(messageInput(' hello '),'hello')});

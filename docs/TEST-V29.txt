@@ -1,0 +1,686 @@
+
+> nexora-one@29.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: wallet validation
+ok 1 - wallet validation
+  ---
+  duration_ms: 1.081814
+  type: 'test'
+  ...
+# Subtest: workflow mapping
+ok 2 - workflow mapping
+  ---
+  duration_ms: 1.227643
+  type: 'test'
+  ...
+# Subtest: totals
+ok 3 - totals
+  ---
+  duration_ms: 0.657709
+  type: 'test'
+  ...
+# Subtest: invalid module and rule
+ok 4 - invalid module and rule
+  ---
+  duration_ms: 0.163842
+  type: 'test'
+  ...
+# Subtest: visual action reorder
+ok 5 - visual action reorder
+  ---
+  duration_ms: 2.158462
+  type: 'test'
+  ...
+# Subtest: invalid reorder preserves sequence
+ok 6 - invalid reorder preserves sequence
+  ---
+  duration_ms: 0.350475
+  type: 'test'
+  ...
+# Subtest: cross-app copy strips unrelated fields
+ok 7 - cross-app copy strips unrelated fields
+  ---
+  duration_ms: 0.359873
+  type: 'test'
+  ...
+# Subtest: invalid cross-app target
+ok 8 - invalid cross-app target
+  ---
+  duration_ms: 2.03078
+  type: 'test'
+  ...
+# Subtest: stream preserves partial frame
+ok 9 - stream preserves partial frame
+  ---
+  duration_ms: 0.404812
+  type: 'test'
+  ...
+# Subtest: legacy conditions always match
+ok 10 - legacy conditions always match
+  ---
+  duration_ms: 1.315373
+  type: 'test'
+  ...
+# Subtest: condition rejects unmatched expense
+ok 11 - condition rejects unmatched expense
+  ---
+  duration_ms: 0.331895
+  type: 'test'
+  ...
+# Subtest: conditional workflow executes only matching records
+ok 12 - conditional workflow executes only matching records
+  ---
+  duration_ms: 0.566261
+  type: 'test'
+  ...
+# Subtest: widget swap
+ok 13 - widget swap
+  ---
+  duration_ms: 1.523989
+  type: 'test'
+  ...
+# Subtest: invalid widget ignored
+ok 14 - invalid widget ignored
+  ---
+  duration_ms: 0.368405
+  type: 'test'
+  ...
+# Subtest: month end clamp
+ok 15 - month end clamp
+  ---
+  duration_ms: 0.741737
+  type: 'test'
+  ...
+# Subtest: year rollover
+ok 16 - year rollover
+  ---
+  duration_ms: 0.258441
+  type: 'test'
+  ...
+# Subtest: text analysis retained
+ok 17 - text analysis retained
+  ---
+  duration_ms: 1.511231
+  type: 'test'
+  ...
+# Subtest: PDF provider payload
+ok 18 - PDF provider payload
+  ---
+  duration_ms: 1.215596
+  type: 'test'
+  ...
+# Subtest: reject forged PDF
+ok 19 - reject forged PDF
+  ---
+  duration_ms: 1.18489
+  type: 'test'
+  ...
+# Subtest: reject non PDF
+ok 20 - reject non PDF
+  ---
+  duration_ms: 1.284459
+  type: 'test'
+  ...
+# Subtest: model normalization and deduplication
+ok 21 - model normalization and deduplication
+  ---
+  duration_ms: 1.997679
+  type: 'test'
+  ...
+# Subtest: fallback on 503
+ok 22 - fallback on 503
+  ---
+  duration_ms: 32.116456
+  type: 'test'
+  ...
+# Subtest: no fallback on permission error
+ok 23 - no fallback on permission error
+  ---
+  duration_ms: 1.722628
+  type: 'test'
+  ...
+# Subtest: document TXT and question
+ok 24 - document TXT and question
+  ---
+  duration_ms: 0.492328
+  type: 'test'
+  ...
+# Subtest: PDF validation
+ok 25 - PDF validation
+  ---
+  duration_ms: 0.529261
+  type: 'test'
+  ...
+# Subtest: markdown tokens remain text
+ok 26 - markdown tokens remain text
+  ---
+  duration_ms: 0.505159
+  type: 'test'
+  ...
+# Subtest: exclude thought text
+ok 27 - exclude thought text
+  ---
+  duration_ms: 0.502123
+  type: 'test'
+  ...
+# Subtest: DOCX compressed text extraction
+ok 28 - DOCX compressed text extraction
+  ---
+  duration_ms: 1.978683
+  type: 'test'
+  ...
+# Subtest: DOCX document analysis parts
+ok 29 - DOCX document analysis parts
+  ---
+  duration_ms: 0.582576
+  type: 'test'
+  ...
+# Subtest: reject invalid archive
+ok 30 - reject invalid archive
+  ---
+  duration_ms: 0.263336
+  type: 'test'
+  ...
+# Subtest: reject oversized archive
+ok 31 - reject oversized archive
+  ---
+  duration_ms: 0.182028
+  type: 'test'
+  ...
+# Subtest: editor escapes executable markup
+ok 32 - editor escapes executable markup
+  ---
+  duration_ms: 1.061563
+  type: 'test'
+  ...
+# Subtest: editor renders bold
+ok 33 - editor renders bold
+  ---
+  duration_ms: 0.628756
+  type: 'test'
+  ...
+# Subtest: DOM conversion retains bold
+ok 34 - DOM conversion retains bold
+  ---
+  duration_ms: 0.293422
+  type: 'test'
+  ...
+# Subtest: DOM conversion ignores scripts
+ok 35 - DOM conversion ignores scripts
+  ---
+  duration_ms: 0.325533
+  type: 'test'
+  ...
+# Subtest: legacy false branch does nothing
+ok 36 - legacy false branch does nothing
+  ---
+  duration_ms: 0.775718
+  type: 'test'
+  ...
+# Subtest: fallback executes only on false condition
+ok 37 - fallback executes only on false condition
+  ---
+  duration_ms: 0.662831
+  type: 'test'
+  ...
+# Subtest: invalid fallback rejected
+ok 38 - invalid fallback rejected
+  ---
+  duration_ms: 0.394162
+  type: 'test'
+  ...
+# Subtest: subtasks normalized and persisted by validator
+ok 39 - subtasks normalized and persisted by validator
+  ---
+  duration_ms: 4.544992
+  type: 'test'
+  ...
+# Subtest: subtask limit
+ok 40 - subtask limit
+  ---
+  duration_ms: 0.320266
+  type: 'test'
+  ...
+# Subtest: legacy task
+ok 41 - legacy task
+  ---
+  duration_ms: 0.235504
+  type: 'test'
+  ...
+# Subtest: preview rejects active content
+ok 42 - preview rejects active content
+  ---
+  duration_ms: 0.298858
+  type: 'test'
+  ...
+# Subtest: text preview accepted
+ok 43 - text preview accepted
+  ---
+  duration_ms: 0.350987
+  type: 'test'
+  ...
+# Subtest: task progress
+ok 44 - task progress
+  ---
+  duration_ms: 0.247895
+  type: 'test'
+  ...
+# Subtest: version matches package and UTF8 icons retained
+ok 45 - version matches package and UTF8 icons retained
+  ---
+  duration_ms: 2.978827
+  type: 'test'
+  ...
+# Subtest: wallet trend sorts dates and accumulates signed amounts
+ok 46 - wallet trend sorts dates and accumulates signed amounts
+  ---
+  duration_ms: 9.53969
+  type: 'test'
+  ...
+# Subtest: empty wallet trend
+ok 47 - empty wallet trend
+  ---
+  duration_ms: 0.207216
+  type: 'test'
+  ...
+# Subtest: workflow branches preserve legacy target
+ok 48 - workflow branches preserve legacy target
+  ---
+  duration_ms: 0.166756
+  type: 'test'
+  ...
+# Subtest: workflow false branch visible
+ok 49 - workflow false branch visible
+  ---
+  duration_ms: 0.164993
+  type: 'test'
+  ...
+# Subtest: no future renewals
+ok 50 - no future renewals
+  ---
+  duration_ms: 1.613634
+  type: 'test'
+  ...
+# Subtest: catch up missed months
+ok 51 - catch up missed months
+  ---
+  duration_ms: 0.452791
+  type: 'test'
+  ...
+# Subtest: catch up bounded
+ok 52 - catch up bounded
+  ---
+  duration_ms: 0.300215
+  type: 'test'
+  ...
+# Subtest: leap month clamp
+ok 53 - leap month clamp
+  ---
+  duration_ms: 0.123735
+  type: 'test'
+  ...
+# Subtest: monthly anchor restores 31st
+ok 54 - monthly anchor restores 31st
+  ---
+  duration_ms: 2.241679
+  type: 'test'
+  ...
+# Subtest: catchup resumes after short month
+ok 55 - catchup resumes after short month
+  ---
+  duration_ms: 0.213876
+  type: 'test'
+  ...
+# Subtest: leap year anchor
+ok 56 - leap year anchor
+  ---
+  duration_ms: 1.611242
+  type: 'test'
+  ...
+# Subtest: group email normalization
+ok 57 - group email normalization
+  ---
+  duration_ms: 0.444344
+  type: 'test'
+  ...
+# Subtest: invalid group rejected
+ok 58 - invalid group rejected
+  ---
+  duration_ms: 0.359975
+  type: 'test'
+  ...
+# Subtest: message limits
+ok 59 - message limits
+  ---
+  duration_ms: 0.170953
+  type: 'test'
+  ...
+# Subtest: invalid group id rejected
+ok 60 - invalid group id rejected
+  ---
+  duration_ms: 0.157061
+  type: 'test'
+  ...
+# Subtest: only group owner manages membership
+ok 61 - only group owner manages membership
+  ---
+  duration_ms: 1.038404
+  type: 'test'
+  ...
+# Subtest: typing accepts booleans only
+ok 62 - typing accepts booleans only
+  ---
+  duration_ms: 1.544738
+  type: 'test'
+  ...
+# Subtest: snapshot exposes only typing email
+ok 63 - snapshot exposes only typing email
+  ---
+  duration_ms: 1.508707
+  type: 'test'
+  ...
+# Subtest: wallet chart includes opening balance before last 30 transactions
+ok 64 - wallet chart includes opening balance before last 30 transactions
+  ---
+  duration_ms: 15.949418
+  type: 'test'
+  ...
+# Subtest: group messages reject non-string payloads
+ok 65 - group messages reject non-string payloads
+  ---
+  duration_ms: 0.646103
+  type: 'test'
+  ...
+# Subtest: widget clamps outside viewport
+ok 66 - widget clamps outside viewport
+  ---
+  duration_ms: 1.84007
+  type: 'test'
+  ...
+# Subtest: widget rejects invalid dimensions
+ok 67 - widget rejects invalid dimensions
+  ---
+  duration_ms: 0.285943
+  type: 'test'
+  ...
+# Subtest: layout accepts known widgets only
+ok 68 - layout accepts known widgets only
+  ---
+  duration_ms: 0.404123
+  type: 'test'
+  ...
+# Subtest: SSE frame escapes newlines
+ok 69 - SSE frame escapes newlines
+  ---
+  duration_ms: 1.686315
+  type: 'test'
+  ...
+# Subtest: overlapping move rejected
+ok 70 - overlapping move rejected
+  ---
+  duration_ms: 0.853471
+  type: 'test'
+  ...
+# Subtest: overlapping resize rejected
+ok 71 - overlapping resize rejected
+  ---
+  duration_ms: 0.227174
+  type: 'test'
+  ...
+# Subtest: valid move accepted
+ok 72 - valid move accepted
+  ---
+  duration_ms: 2.232502
+  type: 'test'
+  ...
+# Subtest: partial saved layout resets
+ok 73 - partial saved layout resets
+  ---
+  duration_ms: 0.22546
+  type: 'test'
+  ...
+# Subtest: overlapping saved layout resets
+ok 74 - overlapping saved layout resets
+  ---
+  duration_ms: 0.23991
+  type: 'test'
+  ...
+# Subtest: valid saved layout retained
+ok 75 - valid saved layout retained
+  ---
+  duration_ms: 1.0383
+  type: 'test'
+  ...
+# Subtest: small bounds respected
+ok 76 - small bounds respected
+  ---
+  duration_ms: 0.205649
+  type: 'test'
+  ...
+# Subtest: stream sends snapshot and no-store headers
+ok 77 - stream sends snapshot and no-store headers
+  ---
+  duration_ms: 87.82925
+  type: 'test'
+  ...
+# Subtest: revoked membership closes stream
+ok 78 - revoked membership closes stream
+  ---
+  duration_ms: 0.636573
+  type: 'test'
+  ...
+# Subtest: stream failure closes safely
+ok 79 - stream failure closes safely
+  ---
+  duration_ms: 0.773339
+  type: 'test'
+  ...
+# Subtest: conversation isolation and self chat
+ok 80 - conversation isolation and self chat
+  ---
+  duration_ms: 51.07317
+  type: 'test'
+  ...
+# Subtest: message validation
+ok 81 - message validation
+  ---
+  duration_ms: 0.268319
+  type: 'test'
+  ...
+# Subtest: only sender gets edit controls
+ok 82 - only sender gets edit controls
+  ---
+  duration_ms: 0.821542
+  type: 'test'
+  ...
+# Subtest: message search is case insensitive and handles invalid rows
+ok 83 - message search is case insensitive and handles invalid rows
+  ---
+  duration_ms: 0.656023
+  type: 'test'
+  ...
+# Subtest: reply validates UUID
+ok 84 - reply validates UUID
+  ---
+  duration_ms: 0.963912
+  type: 'test'
+  ...
+# Subtest: unread counts only incoming unread peer messages
+ok 85 - unread counts only incoming unread peer messages
+  ---
+  duration_ms: 0.302443
+  type: 'test'
+  ...
+# Subtest: self chat not unread
+ok 86 - self chat not unread
+  ---
+  duration_ms: 1.077272
+  type: 'test'
+  ...
+# Subtest: reply preview handles deleted messages and bounds text
+ok 87 - reply preview handles deleted messages and bounds text
+  ---
+  duration_ms: 0.231897
+  type: 'test'
+  ...
+# Subtest: presence restricted to contacts in policy helper
+ok 88 - presence restricted to contacts in policy helper
+  ---
+  duration_ms: 1.679118
+  type: 'test'
+  ...
+# Subtest: presence expiry and invalid dates
+ok 89 - presence expiry and invalid dates
+  ---
+  duration_ms: 0.496995
+  type: 'test'
+  ...
+# Subtest: history cursor validates UUID
+ok 90 - history cursor validates UUID
+  ---
+  duration_ms: 0.260114
+  type: 'test'
+  ...
+# Subtest: attachment accepts canonical base64
+ok 91 - attachment accepts canonical base64
+  ---
+  duration_ms: 1.603791
+  type: 'test'
+  ...
+# Subtest: attachment rejects unsafe names and malformed data
+ok 92 - attachment rejects unsafe names and malformed data
+  ---
+  duration_ms: 154.364155
+  type: 'test'
+  ...
+# Subtest: optional attachment
+ok 93 - optional attachment
+  ---
+  duration_ms: 0.152935
+  type: 'test'
+  ...
+# Subtest: Kanban progress persists
+ok 94 - Kanban progress persists
+  ---
+  duration_ms: 2.635496
+  type: 'test'
+  ...
+# Subtest: legacy tasks remain compatible
+ok 95 - legacy tasks remain compatible
+  ---
+  duration_ms: 0.439944
+  type: 'test'
+  ...
+# Subtest: drive folder persists
+ok 96 - drive folder persists
+  ---
+  duration_ms: 0.564127
+  type: 'test'
+  ...
+# Subtest: notes retain tags and pin
+ok 97 - notes retain tags and pin
+  ---
+  duration_ms: 0.968145
+  type: 'test'
+  ...
+# Subtest: legacy task default and priority
+ok 98 - legacy task default and priority
+  ---
+  duration_ms: 0.212006
+  type: 'test'
+  ...
+# Subtest: wallet category
+ok 99 - wallet category
+  ---
+  duration_ms: 0.116359
+  type: 'test'
+  ...
+# Subtest: disabled workflow ignored; legacy enabled
+ok 100 - disabled workflow ignored; legacy enabled
+  ---
+  duration_ms: 0.283707
+  type: 'test'
+  ...
+# Subtest: restore clamps coordinates and rejects unknown apps
+ok 101 - restore clamps coordinates and rejects unknown apps
+  ---
+  duration_ms: 2.009224
+  type: 'test'
+  ...
+# Subtest: folder paths include ancestors
+ok 102 - folder paths include ancestors
+  ---
+  duration_ms: 1.404933
+  type: 'test'
+  ...
+# Subtest: leap February
+ok 103 - leap February
+  ---
+  duration_ms: 0.831847
+  type: 'test'
+  ...
+# Subtest: window stays above dock
+ok 104 - window stays above dock
+  ---
+  duration_ms: 0.945433
+  type: 'test'
+  ...
+# Subtest: snap left
+ok 105 - snap left
+  ---
+  duration_ms: 0.215312
+  type: 'test'
+  ...
+# Subtest: no snap center
+ok 106 - no snap center
+  ---
+  duration_ms: 0.114485
+  type: 'test'
+  ...
+# Subtest: ordered multiple actions
+ok 107 - ordered multiple actions
+  ---
+  duration_ms: 1.732016
+  type: 'test'
+  ...
+# Subtest: reject unknown action
+ok 108 - reject unknown action
+  ---
+  duration_ms: 0.305053
+  type: 'test'
+  ...
+# Subtest: legacy single action
+ok 109 - legacy single action
+  ---
+  duration_ms: 0.150793
+  type: 'test'
+  ...
+# Subtest: monthly totals use transaction date
+ok 110 - monthly totals use transaction date
+  ---
+  duration_ms: 2.570177
+  type: 'test'
+  ...
+# Subtest: draft validation
+ok 111 - draft validation
+  ---
+  duration_ms: 0.485147
+  type: 'test'
+  ...
+# Subtest: workflow order immutable
+ok 112 - workflow order immutable
+  ---
+  duration_ms: 0.194139
+  type: 'test'
+  ...
+1..112
+# tests 112
+# suites 0
+# pass 112
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 971.662922

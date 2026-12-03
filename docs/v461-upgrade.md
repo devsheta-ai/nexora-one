@@ -1,0 +1,2 @@
+V46.1 UI hotfix
+Back up project and database, stop server, merge patch, preserve .env.local. Run npm install, npm test, npm run build, npm run dev:live. No migration. Window blur removed, background particles paused by unmount while windows visible, 180ms animations, stable scroll gutter, SVG toolbar. Browser performance not measured. Build blocked: next not found. Two existing tests updated for intentional animation duration and notification icon changes.

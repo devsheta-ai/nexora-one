@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {backupName,connectionEnv} from '../lib/recovery49.mjs';
+test('backup filenames are portable and unique',()=>{const d=new Date('2026-01-01T00:00:00Z');assert.match(backupName(d),/^nexora-[\w-]+\.dump$/);assert.notEqual(backupName(d),backupName(d))});
+test('database credentials are decoded into child environment',()=>{const e=connectionEnv('postgresql://user:p%40ss@localhost:5433/db?sslmode=require');assert.equal(e.PGPASSWORD,'p@ss');assert.equal(e.PGPORT,'5433');assert.equal(e.PGSSLMODE,'require');assert.throws(()=>connectionEnv('https://example.com'))});

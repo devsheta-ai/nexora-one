@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {renewalAllowed} from '../lib/recurring18.mjs';
+test('scheduled renewal respects wallet restriction and viewer role',()=>{const a={email:'a@example.test',role:'member',blocked:[]};assert.equal(renewalAllowed(a),true);assert.equal(renewalAllowed({...a,blocked:['wallet']}),false);assert.equal(renewalAllowed({...a,role:'viewer'}),false);assert.equal(renewalAllowed({...a,role:'viewer',blocked:['wallet']},a.email),true)});

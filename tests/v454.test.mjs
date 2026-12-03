@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {validPolicy,permitted,operation} from '../lib/access454.mjs';
+test('policy validation rejects unknown operations and modules',()=>{assert.ok(validPolicy({notes:['edit']}));assert.ok(!validPolicy({notes:['root']}));assert.ok(!validPolicy({admin:['view']}));});
+test('denials compose with role and app restrictions',()=>{assert.equal(permitted('member',[],{notes:['edit']},'notes','edit'),false);assert.equal(permitted('member',[],{notes:['edit']},'notes','create'),true);assert.equal(permitted('viewer',[],{},'notes','create'),false);assert.equal(permitted('member',['notes'],{},'notes'),false);assert.equal(permitted('member',[],{notes:['view']},'notes','delete'),false);assert.equal(permitted('owner',['notes'],{},'notes','delete'),true);});
+test('HTTP operations map correctly',()=>{assert.equal(operation('DELETE'),'delete');assert.equal(operation('PUT'),'edit');});

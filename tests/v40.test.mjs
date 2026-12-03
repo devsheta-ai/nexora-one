@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {webcrypto} from 'node:crypto';import {createQueueKey,sealItem,openItem} from '../lib/offline40.mjs';
+if(!globalThis.crypto)globalThis.crypto=webcrypto;
+test('queue payload encrypted and round trips',async()=>{const key=await createQueueKey();const item={id:'1',email:'a',created:1,data:{text:'private'}};const sealed=await sealItem(item,key);assert.equal(sealed.data,undefined);assert.equal(key.extractable,false);assert.deepEqual((await openItem(sealed,key)).data,item.data);});
+test('wrong key and altered account rejected',async()=>{const key=await createQueueKey();const sealed=await sealItem({id:'1',email:'a',created:1,mutation:{base:{x:1}}},key);await assert.rejects(openItem(sealed,await createQueueKey()));await assert.rejects(openItem({...sealed,email:'b'},key));});

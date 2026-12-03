@@ -1,0 +1,23 @@
+{
+  "name": "nexora-one",
+  "version": "49.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --test",
+    "worker": "node --env-file=.env.local lib/worker20.mjs",
+    "dev:live": "node server45.mjs --dev",
+    "start:live": "node server45.mjs",
+    "backup": "node --env-file=.env.local lib/backup49.mjs"
+  },
+  "dependencies": {
+    "next": "^15.5.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "pg": "^8.13.0",
+    "jspdf": "^3.0.0",
+    "exceljs": "^4.4.0"
+  }
+}

@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {fitWindow,snapWindow} from '../lib/ultimate.mjs';
+test('window stays above dock',()=>{const w=fitWindow({x:999,y:999,width:800,height:800},1000,700);assert.ok(w.y+w.height<=610);assert.ok(w.x+w.width<=988)});test('snap left',()=>assert.equal(snapWindow(0,100,1200,800).x,12));test('no snap center',()=>assert.equal(snapWindow(600,100,1200,800),null));

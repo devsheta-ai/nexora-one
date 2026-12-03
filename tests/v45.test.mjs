@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {workspaceAccess,realtimePath} from '../lib/access45.mjs';
+test('viewer cannot mutate records, offline queue, chat or roles',()=>{for(const a of ['records','offline-mutation','chat','groups','roles','shares','ai','renew-schedules'])assert.equal(workspaceAccess('viewer',a,'POST'),false);assert.equal(workspaceAccess('viewer','records','GET'),true)});
+test('privileged access and unknown roles fail closed',()=>{assert.equal(workspaceAccess('member','admin','GET'),false);assert.equal(workspaceAccess('auditor','audit','GET'),true);assert.equal(workspaceAccess('owner','roles','PUT'),true);assert.equal(workspaceAccess('unknown','records','GET'),false)});
+test('realtime routes are allowlisted',()=>{assert.equal(realtimePath('/api/chat'),'/api/chat');assert.equal(realtimePath('/api/admin'),null);assert.equal(realtimePath('/api/chat?x=1'),null)});
