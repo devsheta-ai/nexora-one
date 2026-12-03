@@ -1,0 +1,7 @@
+# Mobile redesign (source revision)
+
+A separate mobile shell is selected at widths up to 900 CSS pixels. The desktop Aurora component is dynamically loaded only for desktop. Existing Module, API routes, SQL, authentication and encrypted offline mutation queue are reused. Mobile navigation is session-scoped, with browser history, full-page modules, a launcher, profile, theme controls and touch gestures. The header and bottom navigation occupy dedicated grid rows. Wide data tables may scroll locally to preserve their contents.
+
+Run `npm ci`, configure environment variables using `.env.example`, then `npm test`, `npm run build`, and `npm start` (or the existing live-server command). No database migration is introduced. Deploy using the existing Render configuration.
+
+Validation: existing Node tests passed (145/145); changed JSX parsed with TypeScript. Dependency installation could not complete from the offline npm cache, so Next.js build, browser/device testing, and authenticated integration testing remain outstanding. Test at 320/375/390/768/900/1024 px, with keyboard open, orientation changes, Android back, iOS safe areas, long press, swipe gestures, theme changes, offline mutation sync, sign-out, and each module's CRUD. Offline reload deliberately shows a public fallback rather than caching private records; existing in-session queued edits remain supported. Haptics and a custom iOS launch image are not implemented. No claim of glitch-free operation is made.
